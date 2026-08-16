@@ -360,6 +360,14 @@ erDiagram
 | 6 | **Products** | Total Sold / Active Product Count, Average Discount, Average Price, Department × Category pivot (sales & margin), top products by quantity and by sales |
 | 7 | **Insight & Recommendation** | Narrative executive summary and 10 strategic recommendations synthesized from the six pages above |
 
+## 📸 Report Screenshots
+<img width="1162" height="640" alt="image" src="https://github.com/user-attachments/assets/4ce2c988-55d7-43bd-ade2-8c5d9ca5380a" />
+<img width="1157" height="632" alt="image" src="https://github.com/user-attachments/assets/34003d1e-00e0-43b1-b22b-a9dfca9a1be5" />
+<img width="1160" height="631" alt="image" src="https://github.com/user-attachments/assets/3137a3c7-c9fa-4ace-8955-5a18d2d4048d" />
+<img width="1155" height="630" alt="image" src="https://github.com/user-attachments/assets/4f85c6b8-1ebc-4686-a9bf-597ba57ac95a" />
+<img width="1157" height="635" alt="image" src="https://github.com/user-attachments/assets/cbf96da1-9dc5-4b29-8fc4-2c7de85d717b" />
+
+
 ### DAX measures
 
 32 measures live in a dedicated `Measures` table, organized around six themes:
